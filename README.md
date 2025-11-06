@@ -1,6 +1,4 @@
-# Agent Development Kit (ADK) Crash Course
-
-This repository contains examples for learning Google's Agent Development Kit (ADK), a powerful framework for building LLM-powered agents.
+# Agent Development Kit (ADK)
 
 ## Getting Started
 
@@ -43,5 +41,3 @@ Each example folder contains a `.env.example` file. For each project you want to
    ```
    GOOGLE_API_KEY=your_api_key_here
    ```
-
-You'll need to repeat this for each example project you want to run.
